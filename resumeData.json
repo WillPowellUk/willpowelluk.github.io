@@ -1,9 +1,9 @@
 {
   "main": {
     "name": "Will Powell",
-    "occupation": "Data Scientist and AI Engineer.",
+    "occupation": "AI Engineer.",
     "image": "ProfileNoBackground.png",
-    "bio": "I am a data scientist, currently building machine learning models, and integrating AI automations for a credit risk company. I am consistently engaged in various projects and try to make an effort to keep them update to date here.",
+    "bio": "AI Engineer. I built and lead production multi-agent chat and voice systems serving 4M customers. I am consistently engaged in various projects and try to keep them up to date here.",
     "contactmessage": "Contact me via email: ",
     "email": "me@willpowell.uk",
     "address": {
@@ -43,7 +43,7 @@
       {
         "school": "Imperial College London",
         "degree": "Masters in Applied Machine Learning",
-        "graduated": "September 2023 - Present",
+        "graduated": "October 2023 - September 2024",
         "description": "Distinction and top of cohort. Received Dean’s List (2024) for outstanding academic achievement. See the Portfolio section for my thesis."
       },
       {
@@ -61,20 +61,20 @@
     ],
     "work": [
       {
-        "company": "Lendable",
+        "company": "Zable (formerly Lendable)",
         "title": "Senior Data Scientist",
         "years": "February 2025 - Present",
-        "description": "Lendable is a fast-growing fintech operating across the UK and US. I’m building and scaling an agentic conversational AI serving 3m customers across consumer lending."
+        "description": "Zable (formerly Lendable) is a fast-growing fintech operating across the UK and US. I built and lead production multi-agent chat and voice AI systems serving ~4M customers across consumer lending, alongside fine-tuned LLM document parsers and deep learning pricing models."
       },
       {
         "company": "Mixedbread",
         "title": "Machine Learning Researcher Intern",
         "years": "October 2024 - January 2025",
-        "description": "MixedBread in developing state-of-the-art embedding models which account for 5% of all model downloads on Hugging Face, and widely adopted by industry leaders such as Google and IBM to help with retrieval and RAG. During my time at MixedBread, I contributed to the research, training, and deployment of these multi-modal models, preparing for a SAAS product release."
+        "description": "Mixedbread is developing state-of-the-art embedding models which account for 5% of all model downloads on Hugging Face, and widely adopted by industry leaders such as Google and IBM to help with retrieval and RAG. During my time at Mixedbread, I contributed to the research, training, and deployment of these multi-modal models, preparing for a SaaS product release."
       },
       {
         "company": "BrainPatch",
-        "title": "Research Engineer (Part-Time)",
+        "title": "Research Engineer (Contractor)",
         "years": "June 2021 - September 2024",
         "description": "At BrainPatch, a cutting-edge neurotech start-up building an app store for the brain, I designed a wireless EEG (brain) & ECG (heart) recording device from the ground up - hardware, firmware, software, and machine learning pipeline. I developed firmware to provide real-time streaming to the cloud, built a web app, and implemented ML inference on the cloud. The system enabled real-time monitoring during research trials and will power a commercial ML product for stress detection - also the focus of my Bachelor’s and Master’s research."
       },
@@ -88,7 +88,7 @@
         "company": "PhoneCave",
         "title": "Founder",
         "years": "November 2019 - September 2020",
-        "description": "After being frustrated with my friends' (and my own) obsession with smartphones, I created a start-up, PhoneCave, that aims to get people off their phones. I wanted to design a gadget that can be used for social situations, to have conversations without distractions, to improve productivity and mindfulness. PhoneCave is a simple idea - a lock box for your phone, keeping it out of reach for as long as you set it. I learnt enormously from starting this business – greatly improving my programming, CAD, electronics and PCB design. I also learnt new skills like 3d printing manufacturing, negotiating with suppliers, web designing and marketing. I shipped PhoneCaves to over 10 countries worldwide, held a promotional campaign on kickstarter and seeked investors. Ultimately, this startup was put on hold as it required significant funding for scaling the manufacturing and at the time I did not back my engineering skills highly enough to take that leap."
+        "description": "After being frustrated with my friends' (and my own) obsession with smartphones, I created a start-up, PhoneCave, that aims to get people off their phones. I wanted to design a gadget that can be used for social situations, to have conversations without distractions, to improve productivity and mindfulness. PhoneCave is a simple idea - a lock box for your phone, keeping it out of reach for as long as you set it. I learnt enormously from starting this business – greatly improving my programming, CAD, electronics and PCB design. I also learnt new skills like 3d printing manufacturing, negotiating with suppliers, web designing and marketing. I shipped PhoneCaves to over 10 countries worldwide, held a promotional campaign on Kickstarter and sought investors. Ultimately, this startup was put on hold as it required significant funding for scaling the manufacturing and at the time I did not back my engineering skills highly enough to take that leap."
       }
     ],
     "skills": [
@@ -113,7 +113,7 @@
         "level": "60%"
       },
       {
-        "name": "CloudOps (AWS, HPC, GPC)",
+        "name": "CloudOps (AWS, HPC, GCP)",
         "level": "40%"
       },
       {
@@ -135,7 +135,7 @@
         "url": "https://github.com/WillPowellUk/Modular-Multimodal-Stress-Detector"
       },
       {
-        "title": "EEG Recording Device with Machine Learning for Stress Classification.",
+        "title": "ECG Recording Device with Machine Learning for Stress Classification.",
         "category": "My Bachelor's Dissertation: Design and Implementation of a Single-Lead Chest Strap ECG Recorder for Stress Classification using Machine Learning Methods.",
         "image": "images/EEGRecordingDevice.png",
         "url": "files/bachelorsDissertation.pdf"
@@ -190,7 +190,7 @@
       },
       {
         "title": "DoorDash Labs - Robotics and Automation of Home Deliveries",
-        "category": "DoorDash is an impressive company. Started by 4 Staford Grads in 2013 this country now has a market cap of $24Bn. DoorDash is a perfect demonstrator of how to scale a buisness. I am intrigued what their new robots division, DoorDash Labs, will do for the company.",
+        "category": "DoorDash is an impressive company. Started by 4 Stanford grads in 2013, this company now has a market cap of $24Bn. DoorDash is a perfect demonstrator of how to scale a business. I am intrigued what their new robots division, DoorDash Labs, will do for the company.",
         "image": "images/DOORDASH.png",
         "url": "files/DoorDash Labs - Robotics and Automation of Home Deliveries.pdf"
       },
